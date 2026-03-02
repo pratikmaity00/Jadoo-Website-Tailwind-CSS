@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+/* Volkhov Font */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=VolkhovVolkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+/* Poopins Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* MY CUSTOM CLASSES */
+@theme {
+    --font-primary:  "Volkhov", sans-serif;
+    --font-secondary:  "Poppins", sans-serif;
+
+    --color-oRed: #DF6951;
+    --color-grey: #5E6282;
+    --color-yellow: #F1A501;
+    --color-primary: #181E4B;
+    --color-fadeBlue: #1E1D4C;
+}
+
+@utility container {
+    max-width: 1190px;
+    width: 100%;
+    margin: auto;
+    padding-inline: 15px;
+}
+
+@utility common-padding {
+    padding-block:  95px;
+}
+
+@layer base {
+    img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+    }
+    p {
+        color: var(--color-grey);
+        line-height: 1.8;
+    }
+    span {
+        color: var(--color-grey);
+    }
+    h1 {
+        color: var(--color-primary);
+        font-size: clamp(2rem,5vw,5.25rem);
+        line-height: 1;
+        font-weight: 600;
+        font-family: var(--font-primary);
+        margin-bottom: 35px;
+    }
+    h2 {
+        color: #14183E;
+        font-size: clamp(1.3rem,5vw,3.125rem);
+        line-height: 1;
+        font-weight: 600;
+        font-family: var(--font-primary);
+    }
+    h3 {
+        font-size: 18px;
+        font-weight: 600;
+        color: #5E6282;
+        margin-bottom: 20px;
+    }
+}

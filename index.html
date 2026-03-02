@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jadoo</title>
+    <!-- Fontawesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="./src/output.css" />
+  </head>
+  <body class="bg-white font-secondary">
+    <!-- HEADER -->
+    <header >
+      <nav class="fixed left-0 right-0 top-0 z-50 py-10 w-full">
+        <div class="container flex justify-between">
+          <div>
+            <a href="#"><img src="./images/nav-b-logo.png" alt="logo" /></a>
+          </div>
+          <div class="flex lg:gap-[70px] relative">
+            <div id="navlist" class="hidden p-4 absolute top-[55px] left-[-30%] lg:static lg:flex items-center lg:gap-[70px] lg:p-0"> 
+              <ul class="flex flex-col gap-5 lg:flex-row lg:gap-[70px]">
+                <li>
+                  <a class="hover:text-slate-500 transition" href="#"
+                    >Destinations</a
+                  >
+                </li>
+                <li>
+                  <a class="hover:text-slate-500 transition" href="#">Hotels</a>
+                </li>
+                <li>
+                  <a class="hover:text-slate-500 transition" href="#"
+                    >Flights</a
+                  >
+                </li>
+                <li>
+                  <a class="hover:text-slate-500 transition" href="#"
+                    >Bookings</a
+                  >
+                </li>
+                <li>
+                  <a class="hover:text-slate-500 transition" href="#">Login</a>
+                </li>
+              </ul>
+              <button
+                class="mt-3 lg:mt-0 inline-block rounded-md px-4 py-1 border border-slate-600 hover:text-slate-500 hover:border-slate-500 transition-all cursor-pointer"
+                href="#"
+              >
+                Sign up
+              </button>
+            </div>
+            <div class="flex">
+              <button
+                class="flex gap-1 items-center hover:text-slate-600 cursor-pointer"
+              >
+                <span>EN</span>
+                <span class="text-sm"
+                  ><i class="fa-solid fa-chevron-down"></i
+                ></span>
+              </button>
+              <button id="menu" class="lg:hidden ml-3 text-black text-xl">
+                <span id="on"><i class="fa-solid fa-bars"></i></span>
+                <span id="close" class="hidden"><i class="fa-solid fa-xmark "></i></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section
+        class="bg-[url(../images/hero-bg.png)] bg-no-repeat bg-cover bg-center h-screen pt-[90px]"
+      >
+        <div class="container">
+          <div class="grid grid-cols-1 md:grid-cols-2">
+            <div class="m-auto">
+              <p class="text-oRed font-bold text-xl uppercase mb-3">
+                Best Destinations around the world
+              </p>
+              <h1>Travel, enjoy and live a new and full life</h1>
+              <p class="mb-5">
+                Built Wicket longer admire do barton vanity itself do in it.
+                Preferred to sportsmen it engrossed listening. Park gate sell
+                they west hard for the.
+              </p>
+              <div class="flex items-center gap-8">
+                <a
+                  class="bg-yellow rounded-md px-4 py-3 text-white inline-block hover:bg-amber-500 transition"
+                  href="#"
+                  >Find Out More</a
+                >
+                <a class=" flex gap-3 items-center group" href="#">
+                  <span
+                    class="w-[52px] h-[52px] rounded-full bg-oRed flex justify-center items-center text-white shadow-[0_8px_14px_rgba(255,105,81, 0.3)] group-hover:bg-red-400 transition"
+                    ><i class="fa-solid fa-play"></i
+                  ></span>
+                  <span class="text-grey">Play Demo</span>
+                </a>
+              </div>
+            </div>
+            <figure>
+              <img src="./images/hero-girl-image.png" alt="hero-girl-image" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section
+        class="common-padding relative before:content-[''] before:bg-[url(../images/decor-1.png)] before:bg-cover before:bg-center before:bg-no-repeat before:w-[153px] before:h-[166px] before:absolute before:right-[90px] overflow-hidden before:opacity-0 before:lg:opacity-[0.9]"
+      >
+        <div class="container">
+          <div class="text-center mb-12">
+            <h3 class="uppercase">CATEGORY</h3>
+            <h2 class="capitalize">We Offer Best Services</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="h-full ps-5 pb-5 group">
+              <div
+                class="relative bg-white group-hover:rounded-4xl p-8 group-hover:shadow-lg text-center transition-all"
+              >
+                <div class="flex flex-col gap-4">
+                  <figure>
+                    <img
+                      class="mx-auto w-24 h-24"
+                      src="./images/s-1.png"
+                      alt="services"
+                    />
+                  </figure>
+                  <p
+                    class="text-fadeBlue text-xl font-semibold whitespace-nowrap"
+                  >
+                    Calculated Weather
+                  </p>
+                  <p>
+                    Built Wicket longer admire do barton vanity itself do in it.
+                  </p>
+                </div>
+                <div
+                  class="absolute -bottom-4 -left-4 w-16 h-16 bg-oRed rounded-tl-3xl rounded-br-xl z-[-1] opacity-0 group-hover:opacity-100 transition-all"
+                ></div>
+              </div>
+            </div>
+            <div class="h-full ps-5 pb-5">
+              <div
+                class="relative bg-white rounded-4xl p-8 shadow-lg text-center"
+              >
+                <div class="flex flex-col gap-4">
+                  <figure>
+                    <img
+                      class="mx-auto w-24 h-24"
+                      src="./images/s-2.png"
+                      alt="services"
+                    />
+                  </figure>
+                  <p class="text-fadeBlue text-xl font-semibold">
+                    Best Flights
+                  </p>
+                  <p>
+                    Engrossed listening. Park gate sell they west hard for the.
+                  </p>
+                </div>
+                <div
+                  class="absolute -bottom-4 -left-4 w-16 h-16 bg-oRed rounded-tl-3xl rounded-br-xl z-[-1]"
+                ></div>
+              </div>
+            </div>
+            <div class="h-full ps-5 pb-5 group">
+              <div
+                class="relative bg-white group-hover:rounded-4xl p-8 group-hover:shadow-lg text-center transition-all"
+              >
+                <div class="flex flex-col gap-4">
+                  <figure>
+                    <img
+                      class="mx-auto w-24 h-24"
+                      src="./images/s-3.png"
+                      alt="services"
+                    />
+                  </figure>
+                  <p class="text-fadeBlue text-xl font-semibold">
+                    Local Events
+                  </p>
+                  <p>
+                    Barton vanity itself do in it. Preferd to men it engrossed
+                    listening.
+                  </p>
+                </div>
+                <div
+                  class="absolute -bottom-4 -left-4 w-16 h-16 bg-oRed rounded-tl-3xl rounded-br-xl z-[-1] opacity-0 group-hover:opacity-100 transition-all"
+                ></div>
+              </div>
+            </div>
+            <div class="h-full ps-5 pb-5 group">
+              <div
+                class="relative bg-white group-hover:rounded-4xl p-8 group-hover:shadow-lg text-center transition-all"
+              >
+                <div class="flex flex-col gap-4">
+                  <figure>
+                    <img
+                      class="mx-auto w-24 h-24"
+                      src="./images/s-4.png"
+                      alt="services"
+                    />
+                  </figure>
+                  <p class="text-fadeBlue text-xl font-semibold">
+                    Customization
+                  </p>
+                  <p>
+                    We deliver outsourced aviation services for military
+                    customers
+                  </p>
+                </div>
+                <div
+                  class="absolute -bottom-4 -left-4 w-16 h-16 bg-oRed rounded-tl-3xl rounded-br-xl z-[-1] opacity-0 group-hover:opacity-100 transition-all"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DESTINATIONS -->
+      <section class="common-padding">
+        <div
+          class="container relative after:content-[''] after:bg-[url(../images/decor-2.png)] after:bg-no-repeat after:bg-cover after:bg-center after:absolute after:w-[100px] after:h-[250px] after:right-[2px] after:bottom-[30px] after:z-[-1] after:opacity-0 after:lg:opacity-[0.9]"
+        >
+          <div class="text-center mb-12">
+            <h3 class="uppercase">Top Selling</h3>
+            <h2 class="capitalize">Top Destinations</h2>
+          </div>
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-8"
+          >
+            <div class="rounded-2xl bg-white shadow-2xl overflow-hidden group">
+              <figure class="w-full h-80 overflow-hidden">
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition"
+                  src="./images/d-1.webp"
+                  alt="Destinations"
+                />
+              </figure>
+              <div class="p-4">
+                <div class="flex justify-between mb-3">
+                  <span class="font-semibold">London, UK</span>
+                  <span>$4.2k</span>
+                </div>
+                <div class="flex gap-3 items-center">
+                  <figure><img src="./images/navigation.png" alt="" /></figure>
+                  <span>12 Days Trip</span>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-2xl bg-white shadow-2xl overflow-hidden group">
+              <figure class="w-full h-80 overflow-hidden">
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition"
+                  src="./images/d-2.jpg"
+                  alt="Destinations"
+                />
+              </figure>
+              <div class="p-4">
+                <div class="flex justify-between mb-3">
+                  <span class="font-semibold">Full Europe</span>
+                  <span>$15k</span>
+                </div>
+                <div class="flex gap-3 items-center">
+                  <figure><img src="./images/navigation.png" alt="" /></figure>
+                  <span>28 Days Trip</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="sm:col-span-2 lg:col-span-1 rounded-2xl bg-white shadow-2xl overflow-hidden group"
+            >
+              <figure class="w-full h-80 overflow-hidden">
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition"
+                  src="./images/d-3.webp"
+                  alt="Destinations"
+                />
+              </figure>
+              <div class="p-4">
+                <div class="flex justify-between mb-3">
+                  <span class="font-semibold">Rome, Italty</span>
+                  <span>$5,42k</span>
+                </div>
+                <div class="flex gap-3 items-center">
+                  <figure><img src="./images/navigation.png" alt="" /></figure>
+                  <span>10 Days Trip</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BOOK TRIP -->
+      <section class="common-padding">
+        <div class="container">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div id="left">
+              <div class="text-center lg:text-start mb-12">
+                <h3>Easy and Fast</h3>
+                <h2 class="capitalize">Book your next trip in 3 easy steps</h2>
+              </div>
+              <div class="flex flex-col md:flex-row lg:flex-col gap-8">
+                <div
+                  class="flex flex-col items-center lg:flex-row lg:items-start gap-5"
+                >
+                  <figure><img src="./images/step-1.png" alt="" /></figure>
+                  <div
+                    class="flex flex-col items-center text-center lg:text-start lg:items-start"
+                  >
+                    <p class="font-bold">Choose Destination</p>
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Urna, tortor tempus.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col items-center lg:flex-row lg:items-start gap-5"
+                >
+                  <figure><img src="./images/step-2.png" alt="" /></figure>
+                  <div
+                    class="flex flex-col items-center text-center lg:text-start lg:items-start"
+                  >
+                    <p class="font-bold">Make Payment</p>
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Urna, tortor tempus.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col items-center lg:flex-row lg:items-start gap-5"
+                >
+                  <figure><img src="./images/step-3.png" alt="" /></figure>
+                  <div
+                    class="flex flex-col items-center text-center lg:text-start lg:items-start"
+                  >
+                    <p class="font-bold">Reach Airport on Selected Date</p>
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Urna, tortor tempus.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div id="right" class="flex items-center">
+              <div
+                class="max-w-[370px] w-full m-auto shadow-2xl rounded-3xl sm:rounded-4xl bg-white p-3 sm:p-5 relative"
+              >
+                <div
+                  class="absolute w-96 h-96 bg-blue-400 rounded-full blur-3xl opacity-30 -z-10 top-[-50px] right-[-50px]"
+                ></div>
+                <figure class="w-full">
+                  <img
+                    class="w-full object-cover"
+                    src="./images/trip-image.jpg"
+                    alt=""
+                  />
+                </figure>
+                <div class="pt-5">
+                  <p class="text-black font-semibold">Trip To Greece</p>
+                  <p class="text-[12px] mb-3">14-29 June | by Robbin joseph</p>
+                  <div class="flex gap-3 mb-4">
+                    <figure
+                      class="w-[30px] h-[30px] rounded-full bg-gray-100 flex items-center justify-center"
+                    >
+                      <a href="#"><img src="./images/leaf.png" alt="" /></a>
+                    </figure>
+                    <figure
+                      class="w-[30px] h-[30px] rounded-full bg-gray-100 flex items-center justify-center"
+                    >
+                      <a href="#"><img src="./images/map.png" alt="" /></a>
+                    </figure>
+                    <figure
+                      class="w-[30px] h-[30px] rounded-full bg-gray-100 flex items-center justify-center"
+                    >
+                      <a href="#"><img src="./images/send-2.png" alt="" /></a>
+                    </figure>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-4">
+                      <figure>
+                        <img src="./images/building.png" alt="" />
+                      </figure>
+                      <p class="text-[12px] text-gray-400">24 people going</p>
+                    </div>
+                    <figure>
+                      <a href="#"><img src="./images/heart.png" alt="" /></a>
+                    </figure>
+                  </div>
+                </div>
+                <!-- sub card -->
+                <div
+                  class="p-3 bg-white rounded-xl shadow-2xl max-w-[240px] w-full absolute right-[-50px] bottom-12"
+                >
+                  <div class="flex gap-3">
+                    <figure><img src="./images/trip-logo.png" alt="" /></figure>
+                    <div class="flex flex-col gap-1 grow">
+                      <span class="text-[12px]">Ongoing</span>
+                      <span class="text-black">Trip to rome</span>
+                      <span class="text-black text-[12px]"
+                        ><span class="text-indigo-500">40% </span
+                        >completed</span
+                      >
+                      <div class="w-full bg-gray-200 h-1 rounded-full">
+                        <div
+                          class="bg-indigo-500 h-1 rounded-full w-[40%]"
+                        ></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section class="common-padding">
+        <div class="container">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+            <div class="text-center lg:text-start">
+              <h3 class="uppercase">Testimonials</h3>
+              <h2 class="capitalize mb-12">What people say about Us.</h2>
+              <div class="flex gap-3 justify-center lg:justify-start">
+                <span
+                  class="w-[10px] h-[10px] rounded-full bg-slate-600"
+                ></span>
+                <span
+                  class="w-[10px] h-[10px] rounded-full bg-slate-200"
+                ></span>
+                <span
+                  class="w-[10px] h-[10px] rounded-full bg-slate-200"
+                ></span>
+              </div>
+            </div>
+
+            <div class="relative mx-auto">
+              <figure class="absolute top-[-40px] left-[-40px]">
+                <img src="./images/testimaonial.png" alt="" />
+              </figure>
+              <div
+                class="p-5 rounded-xl bg-white shadow-lg max-w-[500px] w-full"
+              >
+                <p class="mb-5">
+                  “On the Windows talking painted pasture yet its express
+                  parties use. Sure last upon he same as knew next. Of believed
+                  or diverted no.”
+                </p>
+                <span class="font-semibold">Mike taylor</span>
+                <span class="block text-[12px]">Petoria, South Africa</span>
+              </div>
+              <div
+                class="p-5 rounded-xl bg-white border border-slate-200 max-w-[500px] w-full absolute left-[5%] top-[30%] z-[-20]"
+              >
+                <p class="mb-5">
+                  “On the Windows talking painted pasture yet its express
+                  parties use. Sure last upon he same as knew next. Of believed
+                  or diverted no.”
+                </p>
+                <span class="font-semibold">Chris Thomas</span>
+                <span class="block text-[12px]">CEO of Red Button</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LOGOS -->
+      <section class="common-padding">
+        <div class="container">
+          <div class="flex items-center justify-center gap-6">
+            <figure
+              class="w-[160px] h-[60px] rounded-xl flex justify-center items-center hover:bg-white hover:shadow-xl transition-all"
+            >
+              <img src="./images/c-1.png" alt="" />
+            </figure>
+            <figure
+              class="w-[160px] h-[60px] rounded-xl flex justify-center items-center hover:bg-white hover:shadow-xl transition-all"
+            >
+              <img src="./images/c-2.png" alt="" />
+            </figure>
+            <figure
+              class="w-[200px] h-[60px] rounded-xl flex justify-center items-center hover:bg-white hover:shadow-xl transition-all"
+            >
+              <img src="./images/c-3.png" alt="" />
+            </figure>
+            <figure
+              class="w-[200px] h-[60px] rounded-xl flex justify-center items-center hover:bg-white hover:shadow-xl transition-all"
+            >
+              <img src="./images/c-4.png" alt="" />
+            </figure>
+            <figure
+              class="w-[160px] h-[60px] rounded-xl flex justify-center items-center hover:bg-white hover:shadow-xl transition-all"
+            >
+              <img src="./images/c-5.png" alt="" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section
+        class="common-padding relative before:content-[''] before:bg-[url(../images/Group.png)] before:bg-cover before:bg-center before:bg-no-repeat before:w-[153px] before:h-[166px] before:absolute before:right-[90px] before:bottom-0 overflow-hidden before:opacity-0 before:lg:opacity-[0.9]"
+      >
+        <div class="container">
+          <div
+            class="bg-purple-100 py-16 px-20 rounded-tl-[60px] rounded-tr-2xl rounded-br-2xl rounded-bl-2xl relative"
+          >
+            <h2 class="mb-6 text-center text-gray-600 text-3xl">
+              Subscribe to get information, latest news and other interesting
+              offers about Jadoo
+            </h2>
+            <form class="flex justify-center gap-4">
+              <div class="flex items-center bg-white rounded-xl px-4 py-3">
+                <span class="me-3"><i class="fa-solid fa-envelope"></i></span>
+                <input
+                  class="bg-transparent outline-none w-full text-gray-600 placeholder-gray-400"
+                  type="email"
+                  name="mail"
+                  placeholder="Email"
+                />
+              </div>
+              <input
+                class="rounded-lg px-4 py-2 bg-orange-400 text-white"
+                type="submit"
+                value="Subscribe"
+              />
+            </form>
+            <div
+              class="bg-indigo-500 w-[40px] h-[40px] rounded-full flex items-center justify-center text-white absolute right-[-10px] top-[-10px]"
+            >
+              <i class="fa-solid fa-paper-plane"></i>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="common-padding">
+      <div class="container">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5">
+          <div>
+            <figure class="mb-4">
+              <a href="#"><img src="./images/foot-b-logo.png" alt="" /></a>
+            </figure>
+            <p>Book your trip in minute, get full Control for much longer.</p>
+          </div>
+          <div>
+            <p class="font-bold text-black mb-3">Company</p>
+            <ul class="flex flex-col gap-3">
+              <li><a class="text-grey" href="#">About</a></li>
+              <li><a class="text-grey" href="#">Careers</a></li>
+              <li><a class="text-grey" href="#">Mobile</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="font-bold text-black mb-3">Contact</p>
+            <ul class="flex flex-col gap-3">
+              <li><a class="text-grey" href="#">Help/FAQ</a></li>
+              <li><a class="text-grey" href="#">Press</a></li>
+              <li><a class="text-grey" href="#">Affilates</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="font-bold text-black mb-3">More</p>
+            <ul class="flex flex-col gap-3">
+              <li><a class="text-grey" href="#">Airlinefees</a></li>
+              <li><a class="text-grey" href="#">Airline</a></li>
+              <li><a class="text-grey" href="#">Low fare tips</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="flex gap-3 mb-3">
+              <a
+                class="w-[35px] h-[35px] rounded-full bg-white text-black shadow flex items-center justify-center hover:bg-violet-300 transition"
+                href="#"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a
+                class="w-[35px] h-[35px] rounded-full bg-white text-black shadow flex items-center justify-center hover:bg-violet-300 transition"
+                href="#"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a
+                class="w-[35px] h-[35px] rounded-full bg-white text-black shadow flex items-center justify-center hover:bg-violet-300 transition"
+                href="#"
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+            </div>
+            <p class="mb-3">Discover our app</p>
+            <div class="flex gap-2">
+              <div
+                class="w-[200px] h-[40px] flex items-center justify-center bg-black rounded-4xl"
+              >
+                <a class="flex items-center gap-3 rounded-xl" href="#">
+                  <figure><img src="./images/google-play.png" alt="" /></figure>
+                  <div class="flex flex-col">
+                    <span class="text-[10px] text-white font-semibold"
+                      >Get On</span
+                    >
+                    <span class="text-[12px] whitespace-nowrap"
+                      >GOOGLE PLAY</span
+                    >
+                  </div>
+                </a>
+              </div>
+              <div
+                class="w-[200px] h-[40px] flex items-center justify-center bg-black rounded-4xl"
+              >
+                <a class="flex items-center gap-3 rounded-xl" href="#">
+                  <figure><img src="./images/apple.png" alt="" /></figure>
+                  <div class="flex flex-col">
+                    <span class="text-[10px] text-white font-semibold">Available on the</span>
+                    <span class="text-[12px] whitespace-nowrap">Apple Store</span>
+                  </div>
+                </a>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JS FILE -->
+    <script src="./js/main.js"></script>
+  </body>
+</html>
